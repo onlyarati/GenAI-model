@@ -35,7 +35,7 @@ def generate_sql(natural_text: str) -> str:
     ]
 
     response = client.chat.completions.create(
-        model="gpt-4o-mini",
+        model="gpt-4o-mini-free",
         messages=messages
     )
 
